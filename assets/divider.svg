@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 44" width="1280" height="44" role="img" aria-label="divisor">
+<defs>
+  <filter id="starGlow" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="wisps" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.0035 0.009" numOctaves="5" seed="11" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.1 -0.82" result="a"/>
+    <feComposite in="SourceGraphic" in2="a" operator="in"/>
+  </filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#05030f"/><stop offset="1" stop-color="#0a0620"/>
+  </linearGradient>
+  <radialGradient id="nViolet"><stop offset="0" stop-color="#7c3aed" stop-opacity=".85"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <radialGradient id="nBlue"><stop offset="0" stop-color="#2563eb" stop-opacity=".75"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+  <radialGradient id="nPink"><stop offset="0" stop-color="#c026d3" stop-opacity=".6"/><stop offset="1" stop-color="#c026d3" stop-opacity="0"/></radialGradient>
+  <radialGradient id="nSoft"><stop offset="0" stop-color="#a78bfa" stop-opacity=".35"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+
+  <linearGradient id="line" x1="0" x2="1">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#c4b5fd" stop-opacity=".85"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+
+<style>
+  .t{animation:tw 4s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.18}50%{opacity:1}}
+  .sp{transform-box:fill-box;transform-origin:center;animation:sp 5s ease-in-out infinite}
+  @keyframes sp{0%,100%{transform:scale(.55);opacity:.45}50%{transform:scale(1.08);opacity:1}}
+  .neb{animation:neb 14s ease-in-out infinite}
+  @keyframes neb{0%,100%{opacity:.7}50%{opacity:1}}
+  .es{animation:es 12s ease-in-out infinite}
+  .en{animation:en 12s ease-in-out infinite;opacity:0}
+  @keyframes es{0%,44%{opacity:1}50%,94%{opacity:0}100%{opacity:1}}
+  @keyframes en{0%,44%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}
+  .shoot{animation:shoot 11s linear infinite;opacity:0}
+  @keyframes shoot{0%{transform:translateX(0);opacity:0}2%{opacity:1}11%{transform:translateX(620px);opacity:0}100%{transform:translateX(620px);opacity:0}}
+  .glow{animation:glow 7s ease-in-out infinite}
+  @keyframes glow{0%,100%{opacity:.45}50%{opacity:.8}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}.en{opacity:0}}
+</style>
+
+<rect x="120" y="21.4" width="1040" height="1.2" fill="url(#line)"/>
+<circle class="t" cx="463.8" cy="15.7" r="0.89" fill="#e9d5ff" style="animation-duration:3.3s;animation-delay:-3.2s"/><circle class="t" cx="505.7" cy="14.0" r="0.80" fill="#e9d5ff" style="animation-duration:3.1s;animation-delay:-2.6s"/><circle class="t" cx="209.9" cy="14.6" r="0.75" fill="#e9d5ff" style="animation-duration:6.3s;animation-delay:-0.7s"/><circle class="t" cx="363.2" cy="24.3" r="1.07" fill="#e9d5ff" style="animation-duration:5.3s;animation-delay:-2.4s"/><circle class="t" cx="1116.3" cy="13.8" r="1.02" fill="#e9d5ff" style="animation-duration:4.2s;animation-delay:-0.9s"/><circle class="t" cx="257.8" cy="18.6" r="0.99" fill="#e9d5ff" style="animation-duration:3.7s;animation-delay:-3.5s"/><circle class="t" cx="778.9" cy="19.7" r="0.83" fill="#e9d5ff" style="animation-duration:3.3s;animation-delay:-0.4s"/><circle class="t" cx="346.0" cy="25.2" r="0.76" fill="#e9d5ff" style="animation-duration:4.3s;animation-delay:-3.5s"/><circle class="t" cx="593.2" cy="18.4" r="0.98" fill="#e9d5ff" style="animation-duration:5.8s;animation-delay:-1.5s"/><circle class="t" cx="714.4" cy="22.5" r="1.03" fill="#e9d5ff" style="animation-duration:5.9s;animation-delay:-1.7s"/><circle class="t" cx="1120.2" cy="15.1" r="0.75" fill="#e9d5ff" style="animation-duration:6.0s;animation-delay:-0.9s"/><circle class="t" cx="179.2" cy="25.0" r="0.96" fill="#e9d5ff" style="animation-duration:5.3s;animation-delay:-5.3s"/><circle class="t" cx="453.7" cy="25.5" r="0.86" fill="#e9d5ff" style="animation-duration:5.3s;animation-delay:-2.7s"/><circle class="t" cx="980.0" cy="30.0" r="0.78" fill="#e9d5ff" style="animation-duration:5.7s;animation-delay:-0.4s"/><circle class="t" cx="841.5" cy="24.6" r="1.10" fill="#e9d5ff" style="animation-duration:6.3s;animation-delay:-1.7s"/><circle class="t" cx="525.8" cy="25.0" r="0.51" fill="#e9d5ff" style="animation-duration:4.8s;animation-delay:-1.0s"/><circle class="t" cx="257.1" cy="14.1" r="0.96" fill="#e9d5ff" style="animation-duration:3.5s;animation-delay:-1.5s"/>
+<g transform="translate(640.0 22.0)" filter="url(#starGlow)"><path class="sp" d="M0 -9 Q0 0 9 0 Q0 0 0 9 Q0 0 -9 0 Q0 0 0 -9Z" fill="#f3e8ff" style="animation-duration:4.5s;animation-delay:0.0s"/></g>
+<g transform="translate(604.0 22.0)"><path class="sp" d="M0 -3.5 Q0 0 3.5 0 Q0 0 0 3.5 Q0 0 -3.5 0 Q0 0 0 -3.5Z" fill="#c4b5fd" style="animation-duration:5.0s;animation-delay:-2.0s"/></g>
+<g transform="translate(676.0 22.0)"><path class="sp" d="M0 -3.5 Q0 0 3.5 0 Q0 0 0 3.5 Q0 0 -3.5 0 Q0 0 0 -3.5Z" fill="#c4b5fd" style="animation-duration:5.0s;animation-delay:-3.0s"/></g>
+</svg>
