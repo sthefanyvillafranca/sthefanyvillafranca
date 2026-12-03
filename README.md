@@ -10,16 +10,16 @@
 
 ### 🌌 Sobre mí · <sub><i>About me</i></sub>
 
-- 🎓 Estudio **2.º de DAM** (Desarrollo de Aplicaciones Multiplataforma) en Madrid.  
-  <sub><i>2nd-year <b>Multiplatform Application Development</b> student in Madrid.</i></sub>
-- ⚖️ Vengo del **Derecho**: pasé de interpretar sistemas de normas a diseñar sistemas de software.  
-  <sub><i>I come from <b>Law</b>: from interpreting systems of rules to designing software systems.</i></sub>
-- 🔭 Me interesa la **arquitectura**: el *porqué* de cada pieza y cómo encaja en el sistema completo.  
-  <sub><i>I'm drawn to <b>architecture</b>: the why behind every piece and how it fits into the whole system.</i></sub>
-- 🎮 Ahora mismo creo videojuegos en **Unity**, uno de ellos en **realidad virtual**.  
-  <sub><i>Right now I'm building games in <b>Unity</b>, one of them in <b>virtual reality</b>.</i></sub>
-- 🏛️ En prácticas desarrollé en equipo un sistema web de gestión de comercios para un ayuntamiento (PHP · MySQL · JavaScript), con Git y despliegue en un servidor real.  
-  <sub><i>During my internship I co-built a web system to manage local businesses for a town council (PHP · MySQL · JavaScript), using Git and deploying to a live server.</i></sub>
+- 🎓 Estudio **2.º de DAM** (Desarrollo de Aplicaciones Multiplataforma) en Madrid.
+  > *2nd-year **Multiplatform Application Development** student in Madrid.*
+- ⚖️ Vengo del **Derecho**: pasé de interpretar sistemas de normas a diseñar sistemas de software.
+  > *I come from **Law**: from interpreting systems of rules to designing software systems.*
+- 🔭 Me interesa la **arquitectura**: el *porqué* de cada pieza y cómo encaja en el sistema completo.
+  > *I'm drawn to **architecture**: the why behind every piece and how it fits into the whole system.*
+- 🎮 Ahora mismo creo videojuegos en **Unity**, uno de ellos en **realidad virtual**.
+  > *Right now I'm building games in **Unity**, one of them in **virtual reality**.*
+- 🏛️ En prácticas desarrollé en equipo un sistema web de gestión de comercios para un ayuntamiento (PHP · MySQL · JavaScript), con Git y despliegue en un servidor real.
+  > *During my internship I co-built a web system to manage local businesses for a town council (PHP · MySQL · JavaScript), using Git and deploying to a live server.*
 
 ### 🛠️ Stack · <sub><i>Tech stack</i></sub>
 
@@ -39,8 +39,9 @@
 
 **🌙 Simulador de sueños** · *Dream Simulator*
 
-Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para Meta Quest.  
-<sub><i>A 3D dream-themed puzzle game, with a virtual reality version for Meta Quest.</i></sub>
+Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para Meta Quest.
+
+> *A 3D dream-themed puzzle game, with a virtual reality version for Meta Quest.*
 
 `Unity` `C#` `VR`
 
@@ -53,8 +54,9 @@ Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para
 
 **⚔️ The Last Life of Sebastian**
 
-Un guerrero gótico, una espada y almas que cargar. Y una pregunta: ¿ser bueno o ser malo?  
-<sub><i>A gothic warrior, a sword and souls to carry. And one question: to be good, or to be evil?</i></sub>
+Un guerrero gótico, una espada y almas que cargar. Y una pregunta: ¿ser bueno o ser malo?
+
+> *A gothic warrior, a sword and souls to carry. And one question: to be good, or to be evil?*
 
 `Unity` `C#` `2D`
 
@@ -66,14 +68,17 @@ Un guerrero gótico, una espada y almas que cargar. Y una pregunta: ¿ser bueno 
 
 #### ☕ Java · Acceso a Datos · <sub><i>Data Access</i></sub>
 
-Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una un paso más en arquitectura:  
-<sub><i>The same business manager (people, payroll and projects), rebuilt in three versions, each one a step further in architecture:</i></sub>
+Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una un paso más en arquitectura:
 
-| | Repositorio · <i>Repository</i> | Qué añade · <i>What it adds</i> |
+> *The same business manager (people, payroll and projects), rebuilt in three versions, each one a step further in architecture:*
+
+| | Repositorio | Qué añade |
 |:-:|---|---|
-| ① | [sistemaEmpresarial](https://github.com/sthefanyvillafranca/sistemaEmpresarial) | Consola en Java + MySQL/JDBC + ficheros · <i>Java console app with MySQL/JDBC and files</i> |
-| ② | [sistemaEmpresarial_maven](https://github.com/sthefanyvillafranca/sistemaEmpresarial_maven) | + Maven y tests con JUnit 5 · <i>+ Maven and JUnit 5 tests</i> |
-| ③ | [sistemaEmpresarial_mvc](https://github.com/sthefanyvillafranca/sistemaEmpresarial_mvc) | + Arquitectura MVC: modelo, vista y controlador · <i>+ MVC architecture: model, view and controller</i> |
+| ① | [sistemaEmpresarial](https://github.com/sthefanyvillafranca/sistemaEmpresarial) | Consola en Java + MySQL/JDBC + ficheros |
+| ② | [sistemaEmpresarial_maven](https://github.com/sthefanyvillafranca/sistemaEmpresarial_maven) | + Maven y tests con JUnit 5 |
+| ③ | [sistemaEmpresarial_mvc](https://github.com/sthefanyvillafranca/sistemaEmpresarial_mvc) | + Arquitectura MVC: modelo, vista y controlador |
+
+> *① Java console app with MySQL/JDBC and files → ② adds Maven and JUnit 5 tests → ③ adds MVC architecture (model, view and controller).*
 
 <sub>Más ejercicios de clase en [mis repositorios](https://github.com/sthefanyvillafranca?tab=repositories) · <i>More coursework in my repositories</i></sub>
 
