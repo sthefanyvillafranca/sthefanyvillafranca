@@ -66,6 +66,39 @@ Un guerrero gótico, una espada y almas que cargar. Y una pregunta: ¿ser bueno 
 </tr>
 </table>
 
+#### 🌐 Web · se pueden probar · <sub><i>Try them live</i></sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🖐️ Onhands**
+
+*Piensa con las manos.* Mi espacio de estudio: mapas de ideas, flashcards con repaso espaciado y control opcional con gestos de las manos. Todo se guarda en tu navegador.
+
+> *Think with your hands. My study space: idea maps, spaced-repetition flashcards and optional hand-gesture control. Everything stays in your browser.*
+
+`JavaScript` `HTML` `CSS`
+
+[▶ Abrir Onhands · *Open Onhands*](https://sthefanyvillafranca.github.io/onhands-study/)
+
+</td>
+<td width="50%" valign="top">
+
+**☀️ Sun and Earth Today**
+
+El Sol y la Tierra de hoy, en 3D, con imágenes reales que los satélites de la NASA y la NOAA tomaron en las últimas horas.
+
+> *Today's Sun and Earth in 3D, built from real images taken by NASA and NOAA satellites in the last few hours.*
+
+`HTML` `3D`
+
+[▶ Verlo en directo · *See it live*](https://sthefanyvillafranca.github.io/sun-and-earth-today/)
+
+</td>
+</tr>
+</table>
+
 #### ☕ Java · Acceso a Datos · <sub><i>Data Access</i></sub>
 
 Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una un paso más en arquitectura:
