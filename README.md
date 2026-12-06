@@ -107,9 +107,9 @@ El Sol y la Tierra de hoy, en 3D, con imágenes reales que los satélites de la 
 
 #### ☕ Java · Acceso a Datos · <sub><i>Data Access</i></sub>
 
-Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una un paso más en arquitectura:
+Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una organizada de una forma distinta:
 
-> *The same business manager (people, payroll and projects), rebuilt in three versions, each one a step further in architecture:*
+> *The same business manager (people, payroll and projects), rebuilt in three versions, each one organized in a different way:*
 
 | | Repositorio | Qué añade |
 |:-:|---|---|
