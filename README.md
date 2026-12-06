@@ -39,6 +39,8 @@
 
 **🌙 Simulador de sueños** · *Dream Simulator*
 
+<a href="https://sthefanyvillafranca.github.io/simulador-prueba/"><img src="https://raw.githubusercontent.com/sthefanyvillafranca/simulador-prueba/main/docs/captura.jpg" width="100%" alt="Prototipo del Simulador de sueños: andén de tren nocturno con panel de control retro" /></a>
+
 Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para Meta Quest.
 
 > *A 3D dream-themed puzzle game, with a virtual reality version for Meta Quest.*
@@ -74,6 +76,8 @@ Un guerrero gótico, una espada y almas que cargar. Y una pregunta: ¿ser bueno 
 
 **🖐️ Onhands**
 
+<a href="https://sthefanyvillafranca.github.io/onhands-study/"><img src="https://raw.githubusercontent.com/sthefanyvillafranca/onhands-study/main/docs/capturas/inicio.webp" width="100%" alt="Portada de Onhands" /></a>
+
 *Piensa con las manos.* Mi espacio de estudio: mapas de ideas, flashcards con repaso espaciado y control opcional con gestos de las manos. Todo se guarda en tu navegador.
 
 > *Think with your hands. My study space: idea maps, spaced-repetition flashcards and optional hand-gesture control. Everything stays in your browser.*
@@ -87,11 +91,13 @@ Un guerrero gótico, una espada y almas que cargar. Y una pregunta: ¿ser bueno 
 
 **☀️ Sun and Earth Today**
 
+<a href="https://sthefanyvillafranca.github.io/sun-and-earth-today/"><img src="https://raw.githubusercontent.com/sthefanyvillafranca/sun-and-earth-today/main/docs/inicio.jpg" width="100%" alt="El Sol, la Tierra y Marte en 3D" /></a>
+
 El Sol y la Tierra de hoy, en 3D, con imágenes reales que los satélites de la NASA y la NOAA tomaron en las últimas horas.
 
 > *Today's Sun and Earth in 3D, built from real images taken by NASA and NOAA satellites in the last few hours.*
 
-`HTML` `3D`
+`Three.js` `GSAP` `3D`
 
 [▶ Verlo en directo · *See it live*](https://sthefanyvillafranca.github.io/sun-and-earth-today/)
 
