@@ -157,6 +157,10 @@ El Sol y la Tierra de hoy, en 3D, con imágenes reales que los satélites de la 
 ### 🐍 Actividad · <sub><i>Activity</i></sub>
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com?user=sthefanyvillafranca&locale=es&background=0B0720&border=2E2357&stroke=3B2F6B&ring=A78BFA&fire=C084FC&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8B7FB0&border_radius=12" height="170" alt="Racha de contribuciones · Contribution streak" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dist/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./dist/snake-light.svg" />
