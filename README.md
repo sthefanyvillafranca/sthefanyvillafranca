@@ -29,8 +29,8 @@
 ### 🛠️ Stack · <sub><i>Tech stack</i></sub>
 
 <p align="center">
-  <sub>Con lo que ya he construido proyectos · <i>What I've built projects with</i></sub><br /><br />
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,php,js,html,css,threejs,cs,unity,git&perline=6" alt="Java, Spring Boot, Maven, MySQL, PHP, JavaScript, HTML, CSS, Three.js, C#, Unity, Git" />
+  <sub>Lo que mejor manejo · <i>What I know best</i></sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=java,html,css" alt="Java, HTML, CSS" />
 </p>
 
 <p align="center">
