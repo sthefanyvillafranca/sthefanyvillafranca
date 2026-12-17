@@ -3,7 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=26&duration=3200&pause=1100&color=C4B5FD&center=true&vCenter=true&width=720&lines=Estudiante+de+2.%C2%BA+de+DAM+en+Madrid;2nd-year+Multiplatform+App+Development+student;Me+fascina+entender+el+porqu%C3%A9+de+todo;I+love+understanding+the+why+behind+everything" alt="Estudiante de DAM en Madrid · DAM student in Madrid" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=26&duration=2200&pause=3200&color=C4B5FD&center=true&vCenter=true&width=720&lines=Me+fascina+entender+el+porqu%C3%A9+de+todo;I+love+understanding+the+why+behind+everything" alt="Me fascina entender el porqué de todo · I love understanding the why behind everything" />
+</p>
+
+<p align="center">
+  🚀 <b>Busco prácticas de DAM para 2027 en Madrid</b><br />
+  <sub><i>Looking for a 2027 software development internship in Madrid</i></sub>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -24,7 +29,13 @@
 ### 🛠️ Stack · <sub><i>Tech stack</i></sub>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,php,mysql,js,html,css,cs,unity,maven,git,github&perline=6" alt="Java, Python, PHP, MySQL, JavaScript, HTML, CSS, C#, Unity, Maven, Git, GitHub" />
+  <sub>Con lo que ya he construido proyectos · <i>What I've built projects with</i></sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,php,js,html,css,threejs,cs,unity,git&perline=6" alt="Java, Spring Boot, Maven, MySQL, PHP, JavaScript, HTML, CSS, Three.js, C#, Unity, Git" />
+</p>
+
+<p align="center">
+  <sub>Aprendiendo ahora · <i>Currently learning</i></sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -107,6 +118,22 @@ El Sol y la Tierra de hoy, en 3D, con imágenes reales que los satélites de la 
 </tr>
 </table>
 
+#### 🤝 En equipo · <sub><i>Team work</i></sub>
+
+**🛂 Space Passport** · [springboot-space-passport](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport)
+
+Un pasaporte interestelar hecho en equipo: cada viajero sella exoplanetas reales de la NASA y la aplicación calcula su edad y su peso en cada planeta, la distancia y la ruta entre estrellas.
+
+> *An interstellar passport built as a team: each traveller stamps real NASA exoplanets and the app works out their age and weight on each planet, the distance and the route between stars.*
+
+Trabajamos con ramas, issues y pull requests. Mi parte: **22 pull requests fusionadas** (modelo y búsqueda en la NASA, cálculos con datos estimados, un servidor MCP para usar la aplicación desde una IA) y la hoja de ruta del equipo.
+
+> *We worked with branches, issues and pull requests. My part: **22 merged pull requests** (data model and NASA search, calculations with estimated data, an MCP server so an AI can use the app) and the team roadmap.*
+
+`Java` `Spring Boot` `MySQL` `NASA API`
+
+[▶ Ver mis pull requests · *See my pull requests*](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport/pulls?q=is%3Apr+author%3Asthefanyvillafranca)
+
 #### ☕ Java · Acceso a Datos · <sub><i>Data Access</i></sub>
 
 Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una organizada de una forma distinta:
@@ -125,12 +152,7 @@ Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tre
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### 📊 Estadísticas · <sub><i>Stats</i></sub>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sthefanyvillafranca&locale=es&background=0B0720&border=2E2357&stroke=3B2F6B&ring=A78BFA&fire=C084FC&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8B7FB0&border_radius=12" height="170" alt="Racha de contribuciones · Contribution streak" />
-  <img src="./profile/top-langs.svg" height="170" alt="Lenguajes más usados · Most used languages" />
-</p>
+### 🐍 Actividad · <sub><i>Activity</i></sub>
 
 <p align="center">
   <picture>
