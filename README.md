@@ -30,7 +30,7 @@
 
 <p align="center">
   <sub>Lo que mejor manejo · <i>What I know best</i></sub><br /><br />
-  <img src="https://skillicons.dev/icons?i=java,html,css" alt="Java, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,git" alt="Java, HTML, CSS, Git" />
 </p>
 
 <p align="center">
