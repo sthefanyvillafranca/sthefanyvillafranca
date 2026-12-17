@@ -31,7 +31,7 @@
 
 ### 🪐 Proyectos · <sub><i>Projects</i></sub>
 
-#### 🎮 Videojuegos en desarrollo · <sub><i>Games in progress</i></sub>
+#### 🎮 Juegos y simulaciones · <sub><i>Games &amp; simulations</i></sub>
 
 <table>
 <tr>
@@ -55,6 +55,8 @@ Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para
 <td width="50%" valign="top">
 
 **🐸 Simulación de un estanque** · *Pond Simulation*
+
+<a href="https://sthefanyvillafranca.github.io/simulacion-estanque/"><img src="./assets/estanque.png" width="100%" alt="Simulación de un estanque: mapa con charcas, rocas, plantas y ranas, junto al estado de cada rana" /></a>
 
 Una pareja de ranas vive en un estanque y nadie las dirige: cada una decide en cada momento según su sed, su hambre, el frío y el peligro. Tú cambias el lugar (agua, rocas, plantas) y miras qué hacen.
 
