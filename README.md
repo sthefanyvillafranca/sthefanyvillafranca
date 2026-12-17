@@ -42,6 +42,38 @@
 
 ### 🪐 Proyectos · <sub><i>Projects</i></sub>
 
+#### ☕ Java · Acceso a Datos · <sub><i>Data Access</i></sub>
+
+Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una organizada de una forma distinta:
+
+> *The same business manager (people, payroll and projects), rebuilt in three versions, each one organized in a different way:*
+
+| | Repositorio | Qué añade |
+|:-:|---|---|
+| ① | [sistemaEmpresarial](https://github.com/sthefanyvillafranca/sistemaEmpresarial) | Consola en Java + MySQL/JDBC + ficheros |
+| ② | [sistemaEmpresarial_maven](https://github.com/sthefanyvillafranca/sistemaEmpresarial_maven) | + Maven y 91 tests con JUnit 5 |
+| ③ | [sistemaEmpresarial_mvc](https://github.com/sthefanyvillafranca/sistemaEmpresarial_mvc) | + Arquitectura MVC: modelo, vista y controlador |
+
+> *① Java console app with MySQL/JDBC and files → ② adds Maven and 91 JUnit 5 tests → ③ adds MVC architecture (model, view and controller).*
+
+<sub>Más ejercicios de clase en [mis repositorios](https://github.com/sthefanyvillafranca?tab=repositories) · <i>More coursework in my repositories</i></sub>
+
+#### 🤝 En equipo · <sub><i>Team work</i></sub>
+
+**🛂 Space Passport** · [springboot-space-passport](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport)
+
+Un pasaporte interestelar hecho en equipo: cada viajero sella exoplanetas reales de la NASA y la aplicación calcula su edad y su peso en cada planeta, la distancia y la ruta entre estrellas.
+
+> *An interstellar passport built as a team: each traveller stamps real NASA exoplanets and the app works out their age and weight on each planet, the distance and the route between stars.*
+
+Trabajamos con ramas, issues y pull requests. Mi parte: **22 pull requests fusionadas** (modelo y búsqueda en la NASA, cálculos con datos estimados, un servidor MCP para usar la aplicación desde una IA) y la hoja de ruta del equipo.
+
+> *We worked with branches, issues and pull requests. My part: **22 merged pull requests** (data model and NASA search, calculations with estimated data, an MCP server so an AI can use the app) and the team roadmap.*
+
+`Java` `Spring Boot` `MySQL` `NASA API`
+
+[▶ Ver mis pull requests · *See my pull requests*](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport/pulls?q=is%3Apr+author%3Asthefanyvillafranca)
+
 #### 🎮 Juegos y simulaciones · <sub><i>Games &amp; simulations</i></sub>
 
 <table>
@@ -119,38 +151,6 @@ El Sol y la Tierra de hoy, en 3D, con imágenes reales que los satélites de la 
 </td>
 </tr>
 </table>
-
-#### 🤝 En equipo · <sub><i>Team work</i></sub>
-
-**🛂 Space Passport** · [springboot-space-passport](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport)
-
-Un pasaporte interestelar hecho en equipo: cada viajero sella exoplanetas reales de la NASA y la aplicación calcula su edad y su peso en cada planeta, la distancia y la ruta entre estrellas.
-
-> *An interstellar passport built as a team: each traveller stamps real NASA exoplanets and the app works out their age and weight on each planet, the distance and the route between stars.*
-
-Trabajamos con ramas, issues y pull requests. Mi parte: **22 pull requests fusionadas** (modelo y búsqueda en la NASA, cálculos con datos estimados, un servidor MCP para usar la aplicación desde una IA) y la hoja de ruta del equipo.
-
-> *We worked with branches, issues and pull requests. My part: **22 merged pull requests** (data model and NASA search, calculations with estimated data, an MCP server so an AI can use the app) and the team roadmap.*
-
-`Java` `Spring Boot` `MySQL` `NASA API`
-
-[▶ Ver mis pull requests · *See my pull requests*](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport/pulls?q=is%3Apr+author%3Asthefanyvillafranca)
-
-#### ☕ Java · Acceso a Datos · <sub><i>Data Access</i></sub>
-
-Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tres versiones, cada una organizada de una forma distinta:
-
-> *The same business manager (people, payroll and projects), rebuilt in three versions, each one organized in a different way:*
-
-| | Repositorio | Qué añade |
-|:-:|---|---|
-| ① | [sistemaEmpresarial](https://github.com/sthefanyvillafranca/sistemaEmpresarial) | Consola en Java + MySQL/JDBC + ficheros |
-| ② | [sistemaEmpresarial_maven](https://github.com/sthefanyvillafranca/sistemaEmpresarial_maven) | + Maven y 91 tests con JUnit 5 |
-| ③ | [sistemaEmpresarial_mvc](https://github.com/sthefanyvillafranca/sistemaEmpresarial_mvc) | + Arquitectura MVC: modelo, vista y controlador |
-
-> *① Java console app with MySQL/JDBC and files → ② adds Maven and 91 JUnit 5 tests → ③ adds MVC architecture (model, view and controller).*
-
-<sub>Más ejercicios de clase en [mis repositorios](https://github.com/sthefanyvillafranca?tab=repositories) · <i>More coursework in my repositories</i></sub>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
