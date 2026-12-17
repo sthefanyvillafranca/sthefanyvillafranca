@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  🚀 <b>Busco prácticas de DAM para 2027 en Madrid</b><br />
+  🚀 <b><a href="https://www.linkedin.com/in/sthefany-villafranca-00280b15a/">Busco prácticas de DAM para 2027 en Madrid</a></b><br />
   <sub><i>Looking for a 2027 software development internship in Madrid</i></sub>
 </p>
 
@@ -52,15 +52,17 @@
 
 <a href="https://sthefanyvillafranca.github.io/simulador-prueba/"><img src="https://raw.githubusercontent.com/sthefanyvillafranca/simulador-prueba/main/docs/captura.jpg" width="100%" alt="Prototipo del Simulador de sueños: andén de tren nocturno con panel de control retro" /></a>
 
-Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para Meta Quest.
+Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para Meta Quest. Está en desarrollo: de momento se puede probar un prototipo web en 2D, que también se juega con la mano delante de la cámara.
 
-> *A 3D dream-themed puzzle game, with a virtual reality version for Meta Quest.*
+> *A 3D dream-themed puzzle game, with a virtual reality version for Meta Quest. It's in development: for now you can try a 2D web prototype, which you can also play with your hand in front of the camera.*
 
-`Unity` `C#` `VR`
+Juego · *Game*: `Unity` `C#` `VR`
+
+Prototipo · *Prototype*: `JavaScript` `Canvas` `MediaPipe`
 
 [▶ Probar el prototipo web · *Try the web prototype*](https://sthefanyvillafranca.github.io/simulador-prueba/)
 
-<sub>🔒 Código privado, prototipo público · <i>Private code, public prototype</i></sub>
+<sub>🔒 Código del juego privado, prototipo público · <i>Game code private, prototype public</i></sub>
 
 </td>
 <td width="50%" valign="top">
@@ -143,10 +145,10 @@ Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tre
 | | Repositorio | Qué añade |
 |:-:|---|---|
 | ① | [sistemaEmpresarial](https://github.com/sthefanyvillafranca/sistemaEmpresarial) | Consola en Java + MySQL/JDBC + ficheros |
-| ② | [sistemaEmpresarial_maven](https://github.com/sthefanyvillafranca/sistemaEmpresarial_maven) | + Maven y tests con JUnit 5 |
+| ② | [sistemaEmpresarial_maven](https://github.com/sthefanyvillafranca/sistemaEmpresarial_maven) | + Maven y 91 tests con JUnit 5 |
 | ③ | [sistemaEmpresarial_mvc](https://github.com/sthefanyvillafranca/sistemaEmpresarial_mvc) | + Arquitectura MVC: modelo, vista y controlador |
 
-> *① Java console app with MySQL/JDBC and files → ② adds Maven and JUnit 5 tests → ③ adds MVC architecture (model, view and controller).*
+> *① Java console app with MySQL/JDBC and files → ② adds Maven and 91 JUnit 5 tests → ③ adds MVC architecture (model, view and controller).*
 
 <sub>Más ejercicios de clase en [mis repositorios](https://github.com/sthefanyvillafranca?tab=repositories) · <i>More coursework in my repositories</i></sub>
 
