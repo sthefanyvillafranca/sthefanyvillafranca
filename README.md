@@ -54,15 +54,15 @@ Juego 3D de puzzles ambientado en sueños, con versión de realidad virtual para
 </td>
 <td width="50%" valign="top">
 
-**⚔️ The Last Life of Sebastian**
+**🐸 Simulación de un estanque** · *Pond Simulation*
 
-Un guerrero gótico, una espada y almas que cargar. Y una pregunta: ¿ser bueno o ser malo?
+Una pareja de ranas vive en un estanque y nadie las dirige: cada una decide en cada momento según su sed, su hambre, el frío y el peligro. Tú cambias el lugar (agua, rocas, plantas) y miras qué hacen.
 
-> *A gothic warrior, a sword and souls to carry. And one question: to be good, or to be evil?*
+> *A pair of frogs lives in a pond and nobody controls them: each one decides, moment by moment, based on thirst, hunger, cold and danger. You change the place (water, rocks, plants) and watch what they do.*
 
-`Unity` `C#` `2D`
+`JavaScript` `Simulación` `Agentes`
 
-<sub>🔒 Repo privado por ahora · <i>Private repo for now</i></sub>
+[▶ Ver el estanque · *See the pond*](https://sthefanyvillafranca.github.io/simulacion-estanque/)
 
 </td>
 </tr>
