@@ -60,19 +60,23 @@ Un mismo gestor empresarial (personas, nóminas y proyectos) reconstruido en tre
 
 #### 🤝 En equipo · <sub><i>Team work</i></sub>
 
-**🛂 Space Passport** · [springboot-space-passport](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport)
+**🛂 Space Passport** · [space-passport](https://github.com/sthefanyvillafranca/space-passport)
 
-Un pasaporte interestelar hecho en equipo: cada viajero sella exoplanetas reales de la NASA y la aplicación calcula su edad y su peso en cada planeta, la distancia y la ruta entre estrellas.
+<p align="center">
+  <a href="https://github.com/sthefanyvillafranca/space-passport"><img src="https://raw.githubusercontent.com/sthefanyvillafranca/space-passport/main/docs/capturas/pasaporte.png" width="80%" alt="El pasaporte de la viajera de ejemplo, con la tarjeta de embarque a TRAPPIST-1 e" /></a>
+</p>
 
-> *An interstellar passport built as a team: each traveller stamps real NASA exoplanets and the app works out their age and weight on each planet, the distance and the route between stars.*
+Un pasaporte interestelar hecho entre dos: cada viajero sella exoplanetas reales de la NASA y la aplicación calcula su edad y su peso en cada planeta, la distancia y la ruta entre estrellas. Es una aplicación web y una API con Spring Boot, JPA y MySQL.
 
-Trabajamos con ramas, issues y pull requests. Mi parte: **22 pull requests fusionadas** (modelo y búsqueda en la NASA, cálculos con datos estimados, un servidor MCP para usar la aplicación desde una IA) y la hoja de ruta del equipo.
+> *An interstellar passport built by two people: each traveller stamps real NASA exoplanets and the app works out their age and weight on each planet, the distance and the route between stars. It's a web app and an API built with Spring Boot, JPA and MySQL.*
 
-> *We worked with branches, issues and pull requests. My part: **22 merged pull requests** (data model and NASA search, calculations with estimated data, an MCP server so an AI can use the app) and the team roadmap.*
+Mi parte: la búsqueda e importación desde la NASA, los cálculos de cada tarjeta, la ruta entre estrellas, un servidor MCP para usar la aplicación desde una IA, la integración continua y el diseño de la web. Trabajamos con ramas, issues y pull requests (**22 de las fusionadas son mías**), y cada push ejecuta más de 230 tests.
 
-`Java` `Spring Boot` `MySQL` `NASA API`
+> *My part: NASA search and import, the calculations on each card, the route between stars, an MCP server so an AI can use the app, continuous integration and the web design. We worked with branches, issues and pull requests (**22 of the merged ones are mine**), and every push runs more than 230 tests.*
 
-[▶ Ver mis pull requests · *See my pull requests*](https://github.com/vvillalbamartinez1501-glitch/springboot-space-passport/pulls?q=is%3Apr+author%3Asthefanyvillafranca)
+`Java` `Spring Boot` `JPA` `MySQL` `NASA API` `MCP`
+
+[▶ Ver el repositorio · *See the repository*](https://github.com/sthefanyvillafranca/space-passport)
 
 #### 🎮 Juegos y simulaciones · <sub><i>Games &amp; simulations</i></sub>
 
